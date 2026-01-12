@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "HealthApp",
+    "slug": "healthapp",
+    "version": "1.0.0",
+    "scheme": "healthapp",
+    "icon": "./assets/images/icon.png",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
